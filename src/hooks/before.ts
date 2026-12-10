@@ -1,7 +1,7 @@
 import { createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
 import type { HookEndpointContext } from "@better-auth/core";
-import type { AuditLogEntry, ResolvedOptions } from "../types";
-import { buildLogEntry, writeEntry } from "../internal";
+import type { AuditLogEntry, ResolvedOptions } from "../types.js";
+import { buildLogEntry, writeEntry } from "../internal.js";
 
 export function createBeforeHooks(opts: ResolvedOptions, modelName: string) {
   return [

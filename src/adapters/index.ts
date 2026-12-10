@@ -1,1 +1,1 @@
-export { MemoryStorage } from "./memory";
+export { MemoryStorage } from "./memory.js";

@@ -1,3 +1,3 @@
-export { createListLogsEndpoint } from "./list-logs";
-export { createGetLogEndpoint } from "./get-log";
-export { createInsertLogEndpoint } from "./insert-log";
+export { createListLogsEndpoint } from "./list-logs.js";
+export { createGetLogEndpoint } from "./get-log.js";
+export { createInsertLogEndpoint } from "./insert-log.js";

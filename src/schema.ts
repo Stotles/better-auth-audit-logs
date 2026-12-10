@@ -1,5 +1,5 @@
 import { mergeSchema } from "better-auth/db";
-import type { AuditLogOptions } from "./types";
+import type { AuditLogOptions } from "./types.js";
 
 export const baseSchema = {
   auditLog: {

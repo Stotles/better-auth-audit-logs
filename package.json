@@ -1,6 +1,6 @@
 {
   "name": "@stotles/better-auth-audit-logs",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Audit log plugin for Better Auth. Captures auth lifecycle events, stores structured log entries, and exposes query endpoints with PII redaction and custom storage backends.",
   "type": "module",
   "license": "MIT",
@@ -33,14 +33,14 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "require": "./dist/index.cjs",
-      "import": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+      "import": "./dist/index.js"
     },
     "./client": {
+      "types": "./dist/client.d.ts",
       "require": "./dist/client.cjs",
-      "import": "./dist/client.js",
-      "types": "./dist/client.d.ts"
+      "import": "./dist/client.js"
     }
   },
   "typesVersions": {

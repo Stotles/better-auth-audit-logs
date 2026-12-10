@@ -1,4 +1,4 @@
-import type { AuditLogSeverity, AuditLogStatus } from "../types";
+import type { AuditLogSeverity, AuditLogStatus } from "../types.js";
 
 // Matched with `action.includes(pattern)` in insertion order, first hit wins. So a pattern that is
 // a substring of another action must come *after* the more specific one (e.g. `revoke-sessions`

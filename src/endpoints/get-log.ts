@@ -1,6 +1,6 @@
 import { createAuthEndpoint, sessionMiddleware, APIError } from "better-auth/api";
-import type { AuditLogEntry, ResolvedOptions } from "../types";
-import { parseMetadata, redactPII } from "../utils";
+import type { AuditLogEntry, ResolvedOptions } from "../types.js";
+import { parseMetadata, redactPII } from "../utils/index.js";
 
 export function createGetLogEndpoint(opts: ResolvedOptions, modelName: string) {
   return createAuthEndpoint(

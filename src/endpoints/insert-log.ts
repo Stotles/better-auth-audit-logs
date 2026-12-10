@@ -1,8 +1,8 @@
 import { createAuthEndpoint, sessionMiddleware, APIError } from "better-auth/api";
 import { z } from "zod";
-import type { ResolvedOptions } from "../types";
-import { buildLogEntryFromAction, writeEntry } from "../internal";
-import { validateMetadataSize } from "../utils/validate-metadata";
+import type { ResolvedOptions } from "../types.js";
+import { buildLogEntryFromAction, writeEntry } from "../internal.js";
+import { validateMetadataSize } from "../utils/validate-metadata.js";
 
 export function createInsertLogEndpoint(opts: ResolvedOptions, modelName: string) {
   return createAuthEndpoint(

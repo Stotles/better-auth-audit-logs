@@ -1,7 +1,7 @@
 import { createAuthMiddleware, isAPIError, type APIError } from "better-auth/api";
 import type { HookEndpointContext } from "@better-auth/core";
-import type { AuditLogEntry, AuditLogStatus, ResolvedOptions } from "../types";
-import { buildLogEntry, writeEntry } from "../internal";
+import type { AuditLogEntry, AuditLogStatus, ResolvedOptions } from "../types.js";
+import { buildLogEntry, writeEntry } from "../internal.js";
 
 type RedirectClassification =
   | { failed: false }

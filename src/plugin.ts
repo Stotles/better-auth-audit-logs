@@ -1,17 +1,17 @@
 import type { BetterAuthPlugin } from "better-auth";
-import { buildSchema, getModelName, validateSchema } from "./schema";
-import { createBeforeHooks, createAfterHooks } from "./hooks";
+import { buildSchema, getModelName, validateSchema } from "./schema.js";
+import { createBeforeHooks, createAfterHooks } from "./hooks/index.js";
 import {
   createListLogsEndpoint,
   createGetLogEndpoint,
   createInsertLogEndpoint,
-} from "./endpoints";
+} from "./endpoints/index.js";
 import type {
   AuditLogOptions,
   PathConfig,
   ResolvedOptions,
-} from "./types";
-import { DEFAULT_METADATA_LIMITS } from "./utils/validate-metadata";
+} from "./types.js";
+import { DEFAULT_METADATA_LIMITS } from "./utils/validate-metadata.js";
 
 const DEFAULT_BEFORE_PATHS = [
   "/sign-out",

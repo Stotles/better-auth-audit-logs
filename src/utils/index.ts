@@ -1,7 +1,7 @@
-export { normalizePath } from "./normalize-path";
-export { inferSeverity } from "./severity";
-export { extractRequestMeta } from "./request-meta";
-export { redactPII, DEFAULT_PII_FIELDS } from "./sanitize";
-export { parseMetadata } from "./parse-metadata";
-export { validateEntry } from "./validate-entry";
-export { withRetry } from "./retry";
+export { normalizePath } from "./normalize-path.js";
+export { inferSeverity } from "./severity.js";
+export { extractRequestMeta } from "./request-meta.js";
+export { redactPII, DEFAULT_PII_FIELDS } from "./sanitize.js";
+export { parseMetadata } from "./parse-metadata.js";
+export { validateEntry } from "./validate-entry.js";
+export { withRetry } from "./retry.js";

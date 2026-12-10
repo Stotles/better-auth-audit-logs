@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AuditLogEntry } from "../types";
+import type { AuditLogEntry } from "../types.js";
 
 /**
  * Runtime schema for validating audit log entries returned by beforeLog hooks.

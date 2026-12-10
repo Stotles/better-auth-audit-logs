@@ -3,7 +3,7 @@ import type {
   AuditLogStorage,
   StorageReadOptions,
   StorageReadResult,
-} from "../types";
+} from "../types.js";
 
 export interface MemoryStorageOptions {
   maxEntries?: number;

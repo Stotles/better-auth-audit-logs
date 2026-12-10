@@ -1,4 +1,4 @@
-import type { PIIRedactionOptions } from "../types";
+import type { PIIRedactionOptions } from "../types.js";
 
 export const DEFAULT_PII_FIELDS = [
   "password",

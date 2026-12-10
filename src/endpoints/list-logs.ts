@@ -1,8 +1,8 @@
 import { createAuthEndpoint, sessionMiddleware, APIError } from "better-auth/api";
 import type { Where } from "better-auth";
 import { z } from "zod";
-import type { AuditLogEntry, ResolvedOptions, StorageReadOptions } from "../types";
-import { parseMetadata, redactPII } from "../utils";
+import type { AuditLogEntry, ResolvedOptions, StorageReadOptions } from "../types.js";
+import { parseMetadata, redactPII } from "../utils/index.js";
 
 export function createListLogsEndpoint(opts: ResolvedOptions, modelName: string) {
   return createAuthEndpoint(
