@@ -1,5 +1,5 @@
 // Node smoke test: verify the built package actually works on Node (not just Bun).
-// Exercises both the ESM and CJS entry points — instantiates the plugin and
+// Loads the ESM build by import and by require(), instantiates the plugin and
 // round-trips an entry through MemoryStorage. Run against ./dist after building.
 import { createRequire } from "node:module";
 import assert from "node:assert/strict";
@@ -37,6 +37,6 @@ async function exercise(mod, label) {
 }
 
 await exercise(await import("../dist/index.js"), "esm");
-await exercise(require("../dist/index.cjs"), "cjs");
+await exercise(require("../dist/index.js"), "require");
 
 console.log("smoke: all checks passed");
