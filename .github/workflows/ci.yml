@@ -60,3 +60,8 @@ jobs:
 
       - name: Smoke-test the built package on Node
         run: node scripts/node-smoke.mjs
+
+      # Checks the packed types resolve for node10, node16 (CJS and ESM) and bundler consumers.
+      - name: Check the package types
+        if: matrix.node-version == 24
+        run: npx --yes @arethetypeswrong/cli@0.18.5 --pack .
