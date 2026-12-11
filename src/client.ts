@@ -1,5 +1,5 @@
 import type { BetterAuthClientPlugin } from "better-auth/client";
-import type { auditLog } from "./plugin";
+import type { auditLog } from "./plugin.js";
 
 export const auditLogClient = () =>
   ({

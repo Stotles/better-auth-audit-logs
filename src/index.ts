@@ -1,6 +1,6 @@
-export { auditLog } from "./plugin";
-export { MemoryStorage } from "./adapters/memory";
-export type { MemoryStorageOptions } from "./adapters/memory";
+export { auditLog } from "./plugin.js";
+export { MemoryStorage } from "./adapters/memory.js";
+export type { MemoryStorageOptions } from "./adapters/memory.js";
 export type {
   AuditLogEntry,
   AuditLogOptions,
@@ -13,4 +13,4 @@ export type {
   CaptureOptions,
   PathConfig,
   MetadataLimitsConfig,
-} from "./types";
+} from "./types.js";

@@ -3,6 +3,9 @@
   "compilerOptions": {
     "noEmit": false,
     "allowImportingTsExtensions": false,
+    // Node resolution, so the build fails on a relative import that a node16 consumer can't follow.
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
     "emitDeclarationOnly": true,
     "declaration": true,
     "declarationMap": false,

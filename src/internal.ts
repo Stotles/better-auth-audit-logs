@@ -4,7 +4,7 @@ import type {
   AuditLogStatus,
   PathConfig,
   ResolvedOptions,
-} from "./types";
+} from "./types.js";
 import {
   normalizePath,
   inferSeverity,
@@ -12,7 +12,7 @@ import {
   redactPII,
   validateEntry,
   withRetry,
-} from "./utils";
+} from "./utils/index.js";
 
 interface BuildParams {
   userId: string | null;
